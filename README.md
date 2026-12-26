@@ -6,6 +6,10 @@ Projekt jest na etapie przygotowań. Pierwszy prototyp obejmie ruch, zbieranie c
 
 Szczegóły rozgrywki, sterowanie i plan prac zawiera [dokument projektu](survival-rpg-dokument-projektu.md).
 
+## Praca zespołowa
+
+Każdy punkt planu rozpoczynamy w osobnym wątku. Przeczytaj [wspólne zasady](AGENTS.md) i sprawdź stan prac w sekcji 6 dokumentu projektu. W nowym wątku możesz użyć polecenia „Przeczytaj AGENTS.md i rozpocznij E1-01”, podając ID swojego zadania.
+
 ## Otwarcie projektu
 
 1. Sklonuj repozytorium lub rozpakuj pobrane archiwum.

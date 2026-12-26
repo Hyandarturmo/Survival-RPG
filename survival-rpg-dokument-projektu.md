@@ -77,8 +77,20 @@ Nazwa robocza. Stan ustaleń: 24.12.2026.
 
 ## 6. Plan prac
 
+#### Stan prac
+
+Etap 0 ukończony. Godot 4.7.2 otwiera pusty projekt. Następny punkt to **E1-01**. Pierwsza scena testowa powstanie w tym zadaniu.
+
+Każdy punkt z polem wyboru ma stałe ID i własny wątek. P1 oznacza próbę całej pierwszej grywalnej wersji po przygotowaniu wymaganych mechanik. Przed rozpoczęciem pracy sprawdź [zasady współpracy](AGENTS.md) i wpis pod wybranym ID.
+
+Pod aktywnym punktem utrzymuj krótki wpis według wzoru.
+
+> W toku / zablokowane / gotowe · osoba · gałąź
+>
+> Decyzje i pliki · wyniki testów · blokada · następny krok
+
 ### Pierwsza grywalna wersja
-- [ ] Ruch po mapie, zbieranie podstawowych materiałów, używanie broni i atakowanie przeciwników
+- [ ] **P1** Ruch po mapie, zbieranie podstawowych materiałów, używanie broni i atakowanie przeciwników
 
 #### Sterowanie i wyposażenie startowe
 
@@ -136,75 +148,75 @@ Gracz ma 100 punktów zdrowia, a Pogłos 60. Atak Pogłosu zadaje 25 obrażeń. 
 **Gotowe do oceny, gdy** gracz potrafi zebrać wszystkie cztery surowce, przerwać pracę w odpowiedzi na ostrzeżenie Pogłosu, pokonać go i dokończyć ścinanie tego samego drzewa z zachowaniem postępu.
 
 ### Etap 0: Założenia i przygotowanie
-- [x] Pętla gry, cele i zasady śmierci
-- [x] Instalacja stabilnego Godota 4 (4.7.2)
-- [x] Repozytorium Git
-- [x] Foldery `scenes`, `scripts`, `resources`, `art`, `audio`
+- [x] **E0-01** Pętla gry, cele i zasady śmierci
+- [x] **E0-02** Instalacja stabilnego Godota 4 (4.7.2)
+- [x] **E0-03** Repozytorium Git
+- [x] **E0-04** Foldery `scenes`, `scripts`, `resources`, `art`, `audio`
 
 **Gotowe, gdy:** jest opis gry i pusty projekt w repozytorium.
 
 ### Etap 1: Fundamenty
-- [ ] Ruch w 8 kierunkach, kamera, kolizje, Y-sort
-- [ ] Interakcja z obiektami
-- [ ] Przedmioty jako `Resource`
-- [ ] Menu nowej gry: seed i tryb śmierci
+- [ ] **E1-01** Ruch w 8 kierunkach, kamera, kolizje, Y-sort
+- [ ] **E1-02** Interakcja z obiektami
+- [ ] **E1-03** Przedmioty jako `Resource`
+- [ ] **E1-04** Menu nowej gry: seed i tryb śmierci
 
 **Gotowe, gdy:** postać chodzi po testowej mapie i podnosi przedmioty.
 
 ### Etap 2: Świat i zapis
-- [ ] Biomy z `FastNoiseLite` (na start las, łąka, woda)
-- [ ] Chunki ładowane wokół gracza
-- [ ] Drzewa, skały, krzewy
-- [ ] Zapis seeda, gracza, ekwipunku i zmian w świecie
+- [ ] **E2-01** Biomy z `FastNoiseLite` (na start las, łąka, woda)
+- [ ] **E2-02** Chunki ładowane wokół gracza
+- [ ] **E2-03** Drzewa, skały, krzewy
+- [ ] **E2-04** Zapis seeda, gracza, ekwipunku i zmian w świecie
 
 **Gotowe, gdy:** po wczytaniu świat wygląda tak samo i gra nie przycina.
 
 ### Etap 3: Pętla przetrwania
-- [ ] Ekwipunek, sakwy, pasek szybkiego wyboru
-- [ ] Zbieranie surowców i wytrzymałość narzędzi
-- [ ] Crafting z recepturami
-- [ ] Zdrowie, głód, pragnienie
-- [ ] Odrodzenie i permadeath
+- [ ] **E3-01** Ekwipunek, sakwy, pasek szybkiego wyboru
+- [ ] **E3-02** Zbieranie surowców i wytrzymałość narzędzi
+- [ ] **E3-03** Crafting z recepturami
+- [ ] **E3-04** Zdrowie, głód, pragnienie
+- [ ] **E3-05** Odrodzenie i permadeath
 
 **Gotowe, gdy:** oba tryby śmierci działają i da się przeżyć dzięki zbieraniu.
 
 ### Etap 4: Walka, dzień i noc
-- [ ] Walka wręcz, później dystansowa
-- [ ] Doświadczenie dla rodzajów broni
-- [ ] 2–3 typy przeciwników z AI i omijaniem przeszkód
-- [ ] Cykl doby, pochodnie, groźniejsze noce
+- [ ] **E4-01** Walka wręcz, później dystansowa
+- [ ] **E4-02** Doświadczenie dla rodzajów broni
+- [ ] **E4-03** 2–3 typy przeciwników z AI i omijaniem przeszkód
+- [ ] **E4-04** Cykl doby, pochodnie, groźniejsze noce
 
 **Gotowe, gdy:** noc wymaga przygotowania.
 
 ### Etap 5: Baza i ulepszenia
-- [ ] Budowanie i rozbiórka na siatce
-- [ ] Mury, drzwi, skrzynie, ognisko, łóżko
-- [ ] Stół warsztatowy z poziomami
-- [ ] Kowadło i naprawa broni oraz pancerza
-- [ ] Ulepszanie sakw, pancerza i broni
+- [ ] **E5-01** Budowanie i rozbiórka na siatce
+- [ ] **E5-02** Mury, drzwi, skrzynie, ognisko, łóżko
+- [ ] **E5-03** Stół warsztatowy z poziomami
+- [ ] **E5-04** Kowadło i naprawa broni oraz pancerza
+- [ ] **E5-05** Ulepszanie sakw, pancerza i broni
 
 **Gotowe, gdy:** testerzy sami chcą rozbudowywać bazę.
 
 ### Etap 6: Dungeony
-- [ ] Wejścia na mapie
-- [ ] Generowanie przy pierwszym wejściu (z seeda)
-- [ ] Pokoje i korytarze, łupy, pułapki, boss
+- [ ] **E6-01** Wejścia na mapie
+- [ ] **E6-02** Generowanie przy pierwszym wejściu (z seeda)
+- [ ] **E6-03** Pokoje i korytarze, łupy, pułapki, boss
 
 **Gotowe, gdy:** każdy dungeon da się przejść i zachowuje swój układ.
 
 ### Etap 7: Żywy świat
-- [ ] Sezony i pogoda wpływające na rozgrywkę
-- [ ] Zagrożenia okresowe z ostrzeżeniem
-- [ ] Bossowie sezonowi i uszkadzanie oraz naprawa murów
-- [ ] Nowe biomy, wrogowie, przedmioty
+- [ ] **E7-01** Sezony i pogoda wpływające na rozgrywkę
+- [ ] **E7-02** Zagrożenia okresowe z ostrzeżeniem
+- [ ] **E7-03** Bossowie sezonowi i uszkadzanie oraz naprawa murów
+- [ ] **E7-04** Nowe biomy, wrogowie, przedmioty
 
 **Gotowe, gdy:** każda pora roku wymaga innej strategii.
 
 ### Etap 8: Szlif i wydanie
-- [ ] Docelowa grafika, animacje, dźwięk, muzyka
-- [ ] Samouczek i ustawienia
-- [ ] Balans, optymalizacja, testy zapisów
-- [ ] Strona na Steam i demo
+- [ ] **E8-01** Docelowa grafika, animacje, dźwięk, muzyka
+- [ ] **E8-02** Samouczek i ustawienia
+- [ ] **E8-03** Balans, optymalizacja, testy zapisów
+- [ ] **E8-04** Strona na Steam i demo
 
 **Gotowe, gdy:** nowa osoba gra bez podpowiedzi i nie trafia na poważne błędy.
 
