@@ -1,0 +1,22 @@
+# Godot editor cache, imported assets and generated exports
+/.godot/
+*.translation
+*.tmp
+/build/
+/exports/
+*.pck
+
+# Local credentials and signing keys
+export_credentials.cfg
+.env
+.env.*
+*.pfx
+*.p12
+*.keystore
+
+# Local editor and operating system files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
